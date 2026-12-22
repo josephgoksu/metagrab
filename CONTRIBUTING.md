@@ -16,8 +16,8 @@ cd metagrab
 go test -short -race ./...
 ```
 
-Go 1.26 or newer is required. Read [AGENTS.md](AGENTS.md) for the layout and
-the rules the code follows (no new root dependencies, no network in unit
+Go 1.26 or newer is required. Read [ARCHITECTURE.md](ARCHITECTURE.md) for the
+scope and [AGENTS.md](AGENTS.md) for the rules the code follows (no new root dependencies, no network in unit
 tests, both parser paths must agree).
 
 ## Pull requests
